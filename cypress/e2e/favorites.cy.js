@@ -56,6 +56,7 @@ describe('favorites', () => {
   it('returns to the same page of results after opening a character', () => {
     cy.contains('button', 'Next').click()
     cy.contains('.character-card', 'Rick Sanchez').should('not.exist')
+    cy.wait(30000)
     cy.get('.character-card').first().contains('a', 'Details').click()
     cy.location('pathname').should('eq', '/characters/21')
     // This test loads several pages, so the API needs another rest here.

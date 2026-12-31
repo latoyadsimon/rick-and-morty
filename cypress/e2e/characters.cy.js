@@ -15,6 +15,7 @@ describe('characters', () => {
     cy.contains('button', 'Previous').should('be.disabled')
     cy.contains('button', 'Next').click()
     cy.contains('.character-card', 'Rick Sanchez').should('not.exist')
+    cy.wait(30000)
     cy.contains('button', 'Previous').click()
     cy.contains('.character-card', 'Rick Sanchez').should('be.visible')
   })

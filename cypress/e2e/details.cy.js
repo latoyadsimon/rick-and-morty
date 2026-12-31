@@ -17,6 +17,7 @@ describe('character details', () => {
 
   it('opens from a card and goes back', () => {
     cy.visit('/characters')
+    cy.wait(30000)
     cy.get('.character-card').first().contains('a', 'Details').click()
     cy.location('pathname').should('eq', '/characters/1')
     // Give the API a rest so it doesn't block us.
