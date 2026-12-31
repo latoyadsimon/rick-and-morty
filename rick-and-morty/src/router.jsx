@@ -55,7 +55,8 @@
 
 // export default router
 
-import { createBrowserRouter } from 'react-router'
+// import { createBrowserRouter } from 'react-router'
+import { createBrowserRouter, createHashRouter } from 'react-router'
 import App from './App.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import CharacterDetailsPage from './pages/CharacterDetailsPage.jsx'
@@ -65,7 +66,12 @@ import FavoriteCharactersPage from './pages/FavoriteCharactersPage.jsx'
 import HomePage from './pages/HomePage.jsx'
 import NotFound from './pages/NotFound.jsx'
 
-const router = createBrowserRouter([
+
+
+// GitHub Pages can't send every path to index.html, so the built app uses #/about.
+const createRouter = import.meta.env.PROD ? createHashRouter : createBrowserRouter
+
+const router = createRouter([
   {
     path: '/',
     element: <App />,
