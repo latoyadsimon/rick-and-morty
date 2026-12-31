@@ -23,4 +23,11 @@ describe('navigation', () => {
     cy.location('pathname').should('eq', '/about')
     cy.window().should('have.property', 'stillHere', true)
   })
+
+    it('shows the episode count from the API', () => {
+    cy.visit('/about')
+    cy.get('#episode-count').should('contain', 'Episodes')
+  })
+
+
 })
