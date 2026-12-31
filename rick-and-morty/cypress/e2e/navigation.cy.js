@@ -5,6 +5,7 @@ describe('navigation', () => {
   })
 
   it('shows the about page', () => {
+    cy.wait(30000)
     cy.visit('/about')
     cy.contains('h1', 'About the show').should('be.visible')
   })
@@ -25,6 +26,7 @@ describe('navigation', () => {
   })
 
     it('shows the episode count from the API', () => {
+    cy.wait(30000)
     cy.visit('/about')
     cy.get('#episode-count').should('contain', 'Episodes')
   })

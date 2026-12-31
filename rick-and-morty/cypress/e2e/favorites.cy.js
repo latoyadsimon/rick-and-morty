@@ -13,7 +13,7 @@ describe('favorites', () => {
 //   })
   beforeEach(() => {
     // Give the API a rest between tests so it doesn't block us.
-    cy.wait(60000)
+    cy.wait(30000)
     cy.visit('/characters')
     cy.get('.character-card').should('have.length', 20)
   })
@@ -59,7 +59,7 @@ describe('favorites', () => {
     cy.get('.character-card').first().contains('a', 'Details').click()
     cy.location('pathname').should('eq', '/characters/21')
     // This test loads several pages, so the API needs another rest here.
-    cy.wait(60000)
+    cy.wait(30000)
     cy.contains('button', 'Back').click()
     cy.get('.character-card').should('have.length', 20)
     cy.contains('.character-card', 'Rick Sanchez').should('not.exist')
