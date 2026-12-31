@@ -61,6 +61,7 @@ import AboutPage from './pages/AboutPage.jsx'
 import CharacterDetailsPage from './pages/CharacterDetailsPage.jsx'
 import CharactersPage from './pages/CharactersPage.jsx'
 import ErrorPage from './pages/ErrorPage.jsx'
+import FavoriteCharactersPage from './pages/FavoriteCharactersPage.jsx'
 import HomePage from './pages/HomePage.jsx'
 import NotFound from './pages/NotFound.jsx'
 
@@ -76,6 +77,7 @@ const router = createBrowserRouter([
           { path: 'about', element: <AboutPage /> },
           { path: 'characters', element: <CharactersPage /> },
           { path: 'characters/:id', element: <CharacterDetailsPage /> },
+          { path: 'favorites', element: <FavoriteCharactersPage /> },
           { path: '*', element: <NotFound /> },
         ],
       },

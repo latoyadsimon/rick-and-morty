@@ -45,10 +45,13 @@ import axios from 'axios'
 import { useEffect, useState } from 'react'
 import Button from 'react-bootstrap/Button'
 import Spinner from 'react-bootstrap/Spinner'
+import { useOutletContext } from 'react-router'
 import CharacterCard from '../components/CharacterCard'
 
 function CharactersPage() {
-  const [currentUrl, setCurrentUrl] = useState('https://rickandmortyapi.com/api/character')
+//   const [currentUrl, setCurrentUrl] = useState('https://rickandmortyapi.com/api/character')
+
+  const { currentUrl, setCurrentUrl } = useOutletContext()
   const [characters, setCharacters] = useState([])
   const [next, setNext] = useState(null)
   const [previous, setPrevious] = useState(null)

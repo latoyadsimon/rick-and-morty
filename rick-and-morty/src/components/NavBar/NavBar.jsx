@@ -58,6 +58,7 @@ function NavBar() {
           <Nav.Link as={Link} to="/">Home</Nav.Link>
           <Nav.Link as={Link} to="/about">About</Nav.Link>
           <Nav.Link as={Link} to="/characters">Characters</Nav.Link>
+          <Nav.Link as={Link} to="/favorites">Favorites</Nav.Link>
         </Nav>
       </Container>
     </Navbar>

@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import Card from 'react-bootstrap/Card'
 import Spinner from 'react-bootstrap/Spinner'
 import { Link, useParams } from 'react-router'
+import FavoriteButton from '../components/FavoriteButton'
 
 function CharacterDetailsPage() {
   const { id } = useParams()
@@ -57,6 +58,7 @@ function CharacterDetailsPage() {
           <li>Episodes: {episodes.join(', ')}</li>
           <li>Added: {new Date(character.created).toLocaleDateString()}</li>
         </ul>
+        <FavoriteButton character={character} />
       </Card.Body>
     </Card>
   )

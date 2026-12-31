@@ -20,6 +20,7 @@ import Button from 'react-bootstrap/Button'
 import Card from 'react-bootstrap/Card'
 import Stack from 'react-bootstrap/Stack'
 import { Link } from 'react-router'
+import FavoriteButton from '../FavoriteButton'
 
 function CharacterCard({ character }) {
   return (
@@ -34,6 +35,7 @@ function CharacterCard({ character }) {
           <Button as={Link} to={`/characters/${character.id}`} variant="outline-primary">
             Details
           </Button>
+          <FavoriteButton character={character} />
         </Stack>
       </Card.Body>
     </Card>
