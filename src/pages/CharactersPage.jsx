@@ -66,7 +66,7 @@ function CharactersPage() {
         if (!ignore) {
           setCharacters(response.data.results)
           setNext(response.data.info.next)
-        //   setPrevious(response.data.info.prev)
+          setPrevious(response.data.info.prev)
           setError('')
         }
       })
