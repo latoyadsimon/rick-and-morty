@@ -67,10 +67,12 @@ function CharactersPage() {
           setCharacters(response.data.results)
           setNext(response.data.info.next)
           setPrevious(response.data.info.prev)
+          setError('')
         }
       })
       .catch(() => {
-        if (!ignore) setError('Could not load characters. Wait a minute, then refresh.')
+        // if (!ignore) setError('Could not load characters. Wait a minute, then refresh.')
+        if (!ignore) setError('Could not load characters. Try another name, or wait a minute and refresh.')
       })
 
     return () => {

@@ -57,7 +57,7 @@ function App() {
 
   return (
     <>
-      <NavBar />
+      <NavBar setCurrentUrl={setCurrentUrl} />
       <main className="mx-auto max-w-6xl p-6">
         <Outlet context={{ favorites, setFavorites, currentUrl, setCurrentUrl }} />
       </main>
